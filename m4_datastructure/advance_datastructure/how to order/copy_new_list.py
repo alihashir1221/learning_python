@@ -2,5 +2,7 @@
 sorted(variable).'''
 letters = ['s', 'e', 'z', 'j']
 print('Original List: ', letters)
-new_list = sorted(letters)
-print('New list: ', new_list)
+ascnew_list = sorted(letters)          #Ascending order
+print('New list(Ascending Order): ', ascnew_list)
+dscnew_list = sorted(letters, reverse = True)  #Descending Order
+print('New list(Descending Order):', dscnew_list)
