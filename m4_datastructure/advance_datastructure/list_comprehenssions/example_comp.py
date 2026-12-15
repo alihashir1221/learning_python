@@ -5,8 +5,8 @@ domains = [
     'WWW.ALIHASHIR.COM'
 ]
 cleaned = [
-    d.lower().replace('www.', '')
-    for d in domains
-    if '.' in d
+    d.lower().replace('www.', '') #Data Transformation
+    for d in domains              #for loop
+    if '.' in d                   #Data Filter
 ]
 print(cleaned)
